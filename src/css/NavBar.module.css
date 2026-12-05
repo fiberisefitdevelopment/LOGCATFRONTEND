@@ -1,0 +1,258 @@
+.NavbarOuter {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.detailSection {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.notifyBtn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.notifyBtn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.notifyCount {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 99px;
+  background: #fff;
+  color: #98004c !important;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+
+.profileBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 4px 10px 4px 4px;
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.15s ease;
+}
+
+.profileBtn:hover,
+.profileBtnOpen {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff;
+  color: #98004c !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+.profileCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  text-align: left;
+}
+
+.profileName {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #fff !important;
+  max-width: 140px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profileEmail {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: rgba(255, 255, 255, 0.68) !important;
+  max-width: 160px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profileRole {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.68) !important;
+  max-width: 160px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 280px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(32, 8, 20, 0.18), 0 0 0 1px rgba(152, 0, 76, 0.06);
+  z-index: 120;
+  overflow: hidden;
+  padding: 0;
+}
+
+.menuHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 14px 12px;
+  background: linear-gradient(180deg, #fdf6f9 0%, #fff 100%);
+  border-bottom: 1px solid #f1e4ea;
+}
+
+.menuAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #98004c;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.menuName {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f1220 !important;
+  line-height: 1.25;
+}
+
+.menuEmail {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #6b5a62 !important;
+  word-break: break-all;
+  line-height: 1.3;
+}
+
+.menuKey {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: #8a6d78 !important;
+}
+
+.menuActions {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 2px;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border: none;
+  background: transparent;
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #2a1a22 !important;
+  cursor: pointer;
+  text-align: left;
+}
+
+.menuItem:hover {
+  background: #f8eef3;
+  color: #98004c !important;
+}
+
+.menuItemDanger:hover {
+  background: #fdecef;
+  color: #b42318 !important;
+}
+
+.menuFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 12px 12px;
+  border-top: 1px solid #f1e4ea;
+}
+
+.menuLink {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #8a6d78 !important;
+  cursor: pointer;
+}
+
+.menuLink:hover {
+  color: #98004c !important;
+}
+
+.dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #d3c2c9;
+}
+
+@media (max-width: 768px) {
+  .profileCopy {
+    display: none;
+  }
+
+  .profileBtn {
+    padding: 3px;
+    border-radius: 50%;
+  }
+
+  .menu {
+    width: min(280px, calc(100vw - 24px));
+  }
+}

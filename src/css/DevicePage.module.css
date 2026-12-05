@@ -1,0 +1,1346 @@
+.insideOuterTable {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  background: 0% 0% no-repeat padding-box #535252;
+  box-shadow: 0px 0px 50px #00000029;
+  border-radius: 20px 20px 0px 0px;
+  height: fit-content;
+  padding: 1rem;
+}
+
+.searchSection {
+  /* background-color: #efefef; */
+  padding: 10px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.224);
+}
+
+.searchSection input {
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+  border: solid rgb(226, 226, 226) 1px;
+  padding: 10px;
+  width: 90%;
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.btn1 {
+  display: none;
+}
+
+.Header {
+  color: #707070;
+}
+
+.searchSection .filterGraphFirstSection {
+  cursor: pointer;
+  background-color: rgb(152, 0, 76);
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 75%;
+}
+
+.NavbarColumn {
+  width: 100%;
+}
+
+.searchSection .filterGraphFirstSection svg {
+  color: #fff;
+  transition-duration: 0.5s;
+}
+
+.heading {
+  margin: auto;
+  font-size: 1.2rem;
+  color: #707070;
+}
+
+.filterWithDate {
+  display: flex;
+  justify-content: flex-end;
+  height: 40px;
+  font-size: 0.9rem !important;
+  color: #646464;
+  cursor: pointer;
+}
+
+.deviceTextData {
+  margin: 0.8rem;
+  width: 6rem;
+  text-align: center;
+  color: white;
+}
+
+.filterWithDate .datafilter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filterWithDate input {
+  margin-left: 10px;
+}
+
+#selectAll {
+  height: 20px;
+  width: 10px;
+}
+
+.searchBtn {
+  display: flex;
+  align-items: center;
+  background-color: rgb(152, 0, 76);
+  color: white;
+  padding: 10px;
+  height: 40px;
+  margin: 5px;
+  border: 0px;
+  border-radius: 10px;
+}
+
+.noDataFound {
+  width: 100%;
+  height: 100px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  font-size: 1.3rem;
+}
+
+.productVersion {
+  padding: 5px;
+  cursor: pointer;
+}
+
+.productVersion:hover {
+  background-color: rgb(152, 0, 76);
+  width: 100%;
+  margin: 5px;
+  color: #fff;
+  transition-duration: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.alertTable .tableHeader {
+  padding: 10px 10px;
+  display: grid;
+  grid-template-columns: 4% 16% 12% 12% 12% 10% 10% 15% 7% 7% 7% 10%;
+  font-weight: 500;
+  font-size: 0.9rem !important;
+  border-bottom: 1px solid rgba(51, 51, 51, 0.137);
+  /* background-color: rgba(122, 122, 122, 0.082); */
+}
+
+.alertTable .tableBody {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.deviceDataText {
+  display: flex;
+  padding: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  /* grid-template-columns: 14% 14% 14% 14% 13% 12% 12% 6% 9%; */
+}
+
+.insideTextData {
+  margin: 0.8rem;
+  width: 8rem;
+  text-align: center;
+}
+
+.tableCard {
+  width: 100%;
+  border-radius: 20px;
+  padding: 0px;
+  position: relative;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 0px 50px;
+  background: 0% 0% no-repeat padding-box padding-box rgb(255, 255, 255);
+}
+
+.regButton {
+  width: 5rem;
+  height: 3rem;
+  background: 0% 0% no-repeat padding-box padding-box rgb(255, 255, 255);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 0px 10px;
+  border-radius: 5px;
+  color: rgb(152, 0, 76);
+  font-size: 0.8rem;
+  border: 0px;
+}
+
+.moreBtn {
+  margin-right: 13px;
+  width: 5rem;
+  height: 3rem;
+  margin-left: 13px;
+  background: 0% 0% no-repeat padding-box padding-box rgb(255, 255, 255);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 0px 10px;
+  border-radius: 5px;
+  color: rgb(152, 0, 76);
+  font-size: 0.8rem;
+  border: 0px;
+}
+
+/* Styles for desktops and larger screens */
+@media (min-width: 1200px) {
+
+  /* Add your CSS rules for desktops here */
+  .deviceDataText {
+    display: flex;
+    padding: 10px;
+  }
+
+  .alertTable .tableBody {
+    grid-template-columns: 14% 7% 12% 12% 11% 10% 9% 11% 7%;
+    align-items: center;
+  }
+  .moreBtn {
+    margin-right: 13px;
+    width: 4rem;
+    height: 2rem;
+    margin-left: 13px;
+    background: 0% 0% no-repeat padding-box padding-box rgb(255, 255, 255);
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 0px 10px;
+    border-radius: 5px;
+    color: rgb(152, 0, 76);
+    font-size: 0.7rem;
+  }
+  .regButton {
+    width: 5rem;
+    height: 2rem;
+    font-size: 0.7rem;
+  }
+}
+
+/* Styles for laptops */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .OuterTable {
+    overflow-x: auto;
+  }
+
+  .deviceDataText {
+    display: flex;
+    padding: 10px;
+    font-size: 0.7rem;
+  }
+
+  .alertTable .tableBody {
+    grid-template-columns: 14% 7% 15% 14% 13% 12% 11% 12% 9%;
+    font-size: 0.7rem;
+  }
+
+  .insideOuterTable {
+    width: 110%;
+  }
+}
+
+/* Styles for tablets */
+@media (min-width: 768px) and (max-width: 991px) {
+  .OuterTable {
+    overflow-x: auto;
+  }
+
+  .deviceDataText {
+    display: flex;
+    padding: 10px;
+    font-size: 0.7rem;
+  }
+
+  .alertTable .tableBody {
+    grid-template-columns: 15% 7% 15% 14% 13% 12% 11% 12% 9%;
+    font-size: 0.7rem;
+    align-items: center;
+  }
+
+  .insideOuterTable {
+    width: 110%;
+  }
+
+  .moreBtn {
+    margin-right: 13px;
+    width: 4rem;
+    height: 2rem;
+    margin-left: 13px;
+    background: 0% 0% no-repeat padding-box padding-box rgb(255, 255, 255);
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 0px 10px;
+    border-radius: 5px;
+    color: rgb(152, 0, 76);
+    font-size: 0.7rem;
+  }
+  .regButton {
+    width: 5rem;
+    height: 2rem;
+    font-size: 0.7rem;
+  }
+}
+
+/* Styles for phones */
+@media (max-width: 767px) {
+
+  /* Add your CSS rules for phones here */
+  .OuterTable {
+    width: fit-content;
+  }
+
+  .tableCard {
+    overflow-x: auto;
+  }
+
+  .insideTextData {
+    margin: 0.8rem;
+    width: 6rem;
+    text-align: center;
+    font-size: 0.8rem;
+  }
+
+  .deviceTextData {
+    margin: 0.8rem;
+    width: 6rem;
+    text-align: center;
+  }
+  .moreBtn {
+    margin-right: 13px;
+    width: 4rem;
+    height: 2rem;
+    margin-left: 13px;
+    background: 0% 0% no-repeat padding-box padding-box rgb(255, 255, 255);
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 0px 10px;
+    border-radius: 5px;
+    color: rgb(152, 0, 76);
+    font-size: 0.7rem;
+  }
+  .regButton {
+    width: 5rem;
+    height: 2rem;
+    font-size: 0.7rem;
+  }
+}
+
+/* Device Summary — modern layout (DeviceNew.jsx) */
+.dsPage {
+  --ds-accent: #98004c;
+  --ds-accent-hover: #7a003d;
+  --ds-accent-soft: rgba(152, 0, 76, 0.08);
+  --ds-bg: #f4f5f7;
+  --ds-text: #1f2937;
+  --ds-muted: #6b7280;
+  --ds-border: #eceef2;
+  min-height: 100vh;
+  background: var(--ds-bg);
+  padding: 5.25rem 1.25rem 2rem;
+  color: var(--ds-text);
+}
+
+.dsInner {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.dsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.dsHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.dsBackBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--ds-accent);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(152, 0, 76, 0.22);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.dsBackBtn:hover {
+  background: var(--ds-accent-hover);
+  transform: translateX(-1px);
+}
+
+.dsTitle {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+.dsSubtitle {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ds-muted);
+}
+
+.dsProjectChip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  color: var(--ds-accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.dsCard {
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(17, 24, 39, 0.05);
+  overflow: hidden;
+}
+
+.dsToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid var(--ds-border);
+}
+
+.dsFilterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  padding: 0.85rem 1.15rem 1rem;
+  border-bottom: 1px solid var(--ds-border);
+  background: #fafbfc;
+}
+
+.dsFilterGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dsFilterLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-right: 0.25rem;
+}
+
+.dsFilterChip {
+  border: 1px solid #e7e9ee;
+  background: #fff;
+  color: #1f1220 !important;
+  border-radius: 999px;
+  padding: 0.32rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.dsFilterChip:hover:not(.dsFilterChipActive) {
+  background: #fdf4f8;
+  border-color: rgba(152, 0, 76, 0.4);
+  color: #1f1220 !important;
+}
+
+.dsFilterChipActive,
+.dsFilterChipActive:hover {
+  background: #98004c;
+  border-color: #98004c;
+  color: #fff !important;
+}
+
+.dsLockLocked {
+  color: #b42318;
+  background: #fef3f2;
+  gap: 0.35rem;
+}
+
+.dsLockUnlocked {
+  color: #067647;
+  background: #ecfdf3;
+  gap: 0.35rem;
+}
+
+.dsSearchWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  max-width: 640px;
+  padding: 0.28rem 0.28rem 0.28rem 0.85rem;
+  background: #f8f9fb;
+  border: 1px solid #e7e9ee;
+  border-radius: 12px;
+}
+
+.dsSearchWrap:focus-within {
+  background: #fff;
+  border-color: rgba(152, 0, 76, 0.35);
+  box-shadow: 0 0 0 3px var(--ds-accent-soft);
+}
+
+.dsSearchIcon {
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.dsSearchInput {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  outline: none;
+  font-size: 0.9rem;
+  color: var(--ds-text);
+  min-width: 0;
+}
+
+.dsSearchBtn {
+  border: 0;
+  border-radius: 9px;
+  background: var(--ds-accent);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+.dsSearchBtn:hover {
+  background: var(--ds-accent-hover);
+}
+
+.dsResultMeta {
+  font-size: 0.8rem;
+  color: var(--ds-muted);
+  white-space: nowrap;
+}
+
+.dsToolbarActions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.dsHospitalBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 0;
+  border-radius: 10px;
+  background: var(--ds-accent);
+  color: #fff;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.dsHospitalBtn:hover {
+  background: var(--ds-accent-hover);
+}
+
+.dsTableWrap {
+  overflow-x: auto;
+}
+
+.dsTable {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  min-width: 1100px;
+}
+
+.dsColId { width: 16%; }
+.dsColStatus { width: 9%; }
+.dsColAlias,
+.dsColLastActive { width: 14%; }
+.dsColDept { width: 10%; }
+.dsColHospital { width: 18%; }
+.dsColWard { width: 8%; }
+.dsColDoctor { width: 12%; }
+.dsColBiomed { width: 11%; }
+.dsColActions { width: 168px; }
+
+.dsTable th {
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6b7280;
+  background: #fafbfc;
+  padding: 0.85rem 0.9rem;
+  border-bottom: 1px solid var(--ds-border);
+  white-space: nowrap;
+}
+
+.dsTable td {
+  padding: 0.85rem 0.9rem;
+  font-size: 0.86rem;
+  color: #374151;
+  border-bottom: 1px solid #f1f2f4;
+  vertical-align: middle;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsTable tbody tr:hover td {
+  background: #fcf8fa;
+}
+
+.dsTable th:last-child,
+.dsTable td:last-child {
+  text-align: right;
+  overflow: visible;
+  padding-left: 0.5rem;
+  padding-right: 0.9rem;
+}
+
+.dsActionCell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.35rem;
+}
+
+.dsRowBtn,
+.dsRowBtnPrimary {
+  appearance: none;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.32rem 0.65rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.dsRowBtn {
+  border: 1px solid rgba(152, 0, 76, 0.28);
+  background: #fff;
+  color: #98004c;
+}
+
+.dsRowBtn:hover {
+  background: var(--ds-accent-soft);
+}
+
+.dsRowBtnPrimary {
+  border: 1px solid var(--ds-accent);
+  background: var(--ds-accent);
+  color: #fff;
+}
+
+.dsRowBtnPrimary:hover {
+  background: var(--ds-accent-hover);
+}
+
+.dsDeviceId {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  color: #111827;
+}
+
+.dsClamp {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsLastActive {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.82rem;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.dsMuted {
+  color: #9ca3af;
+}
+
+.dsStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.dsStatusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.dsStatusActive {
+  color: #067647;
+  background: #ecfdf3;
+}
+
+.dsStatusStandby {
+  color: #b54708;
+  background: #fffaeb;
+}
+
+.dsStatusInactive,
+.dsStatusOffline {
+  color: #6b7280;
+  background: #f3f4f6;
+}
+
+.dsLastSeen {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.72rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.dsMenuWrap {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dsKebab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.dsKebab:hover,
+.dsKebabOpen {
+  background: var(--ds-accent-soft);
+  color: var(--ds-accent);
+  border-color: rgba(152, 0, 76, 0.16);
+}
+
+.dsMenu {
+  position: fixed;
+  z-index: 80;
+  padding: 0.3rem;
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(17, 24, 39, 0.14);
+}
+
+.dsMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: #374151;
+  font-size: 0.84rem;
+  font-weight: 500;
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dsMenuItem:hover {
+  background: var(--ds-accent-soft);
+  color: var(--ds-accent);
+}
+
+.dsEmpty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 280px;
+  color: var(--ds-muted);
+  font-size: 0.95rem;
+}
+
+.dsSpinner {
+  animation: dsSpin 0.8s linear infinite;
+  color: var(--ds-accent);
+}
+
+@keyframes dsSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dsPagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.35rem;
+  padding: 0.9rem 1.15rem 1.1rem;
+  border-top: 1px solid var(--ds-border);
+}
+
+.dsPageBtn,
+.dsPageNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  border: 1px solid var(--ds-border);
+  background: #fff;
+  color: #374151;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.dsPageBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.dsPageBtn:hover:not(:disabled),
+.dsPageNum:hover {
+  border-color: var(--ds-accent);
+  color: var(--ds-accent);
+  background: var(--ds-accent-soft);
+}
+
+.dsPageNumActive,
+.dsPageNumActive:hover {
+  background: var(--ds-accent);
+  color: #fff;
+  border-color: var(--ds-accent);
+}
+
+.dsPageEllipsis {
+  color: var(--ds-muted);
+  padding: 0 0.15rem;
+}
+
+@media (max-width: 768px) {
+  .dsPage {
+    padding: 4.75rem 0.7rem 1.5rem;
+  }
+
+  .dsHeader {
+    align-items: flex-start;
+  }
+
+  .dsToolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dsSearchWrap {
+    max-width: none;
+  }
+}
+
+/* Device Overview */
+.doHeaderMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.doUnregisteredChip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #c2410c;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.doIdentity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.35rem 1.4rem 0.5rem;
+}
+
+.doIdentityBadges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.doLabel {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.doDeviceId {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.05rem;
+  color: #111827;
+  word-break: break-all;
+}
+
+.doError {
+  margin: 0 1.25rem 0.5rem;
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.doStats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.15rem 1.4rem 1.25rem;
+}
+
+.doStat {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1.05rem 1.1rem;
+  background: #f8f9fb;
+  border: 1px solid var(--ds-border);
+  border-radius: 14px;
+  color: var(--ds-accent);
+  grid-column: span 1;
+}
+
+.doStatWide {
+  grid-column: span 2;
+}
+
+.doStat > div {
+  min-width: 0;
+  width: 100%;
+}
+
+.doStat strong {
+  display: block;
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.doDuration {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.15rem;
+}
+
+.doDuration span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.28rem;
+  padding: 0.28rem 0.55rem;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  color: #6b7280;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.doDuration b {
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.doControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding: 0 1.4rem 1.4rem;
+}
+
+.doControlBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.6rem;
+  padding: 0.55rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--ds-border);
+  background: #fff;
+  color: #374151;
+  font-size: 0.88rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.doControlBtn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.doControlBtn:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.doControlReadOnly {
+  cursor: default;
+  pointer-events: none;
+  opacity: 0.72;
+  filter: grayscale(0.12);
+}
+
+.doToneDanger {
+  background: #b42318;
+  border-color: #b42318;
+  color: #fff;
+}
+
+.doToneSuccess {
+  background: #067647;
+  border-color: #067647;
+  color: #fff;
+}
+
+.doTonePending {
+  background: #dc6803;
+  border-color: #dc6803;
+  color: #fff;
+}
+
+.doActionsCard {
+  margin-top: 1.35rem;
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(17, 24, 39, 0.05);
+  padding: 1.35rem 1.4rem 1.55rem;
+  min-height: 22rem;
+}
+
+.doActionsHead {
+  margin-bottom: 1.35rem;
+}
+
+.doActionsHead h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #111827;
+}
+
+.doActionsHead p {
+  margin: 0.35rem 0 0;
+  padding-bottom: 0.25rem;
+  color: var(--ds-muted);
+  font-size: 0.85rem;
+}
+
+.doGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.doTile {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-height: 4.6rem;
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  border-radius: 14px;
+  border: 1px solid var(--ds-border);
+  background: #fff;
+  color: #1f2937;
+  text-decoration: none;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  appearance: none;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.doTile:hover {
+  border-color: var(--ds-accent);
+  background: var(--ds-accent);
+  color: #fff !important;
+  box-shadow: 0 8px 18px rgba(152, 0, 76, 0.18);
+}
+
+.doTile:hover .doTileLabel,
+.doTile:hover .doTileIcon,
+.doTile:hover .doTileIcon svg,
+.doTile:hover span {
+  color: #fff !important;
+}
+
+.doTile:hover .doTileIcon {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.doTileDisabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.doTileIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 10px;
+  background: var(--ds-accent-soft);
+  color: var(--ds-accent);
+  flex-shrink: 0;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.doTileLabel {
+  font-size: 0.9rem;
+  white-space: nowrap;
+  color: #1f2937;
+}
+
+@media (max-width: 960px) {
+  .doStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doStat,
+  .doStatWide {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .doIdentity {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .doStats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Device logs (Monitor Data) */
+.dlInfoRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.15rem;
+}
+
+.dlInfoCard {
+  background: #fff;
+  border: 1px solid var(--ds-border);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.04);
+}
+
+.dlInfoCard strong {
+  display: block;
+  margin-top: 0.2rem;
+  color: #111827;
+  font-size: 0.92rem;
+}
+
+.dlDeviceId {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  letter-spacing: -0.02em;
+  word-break: break-all;
+}
+
+.dlTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--ds-border);
+  background: #fafbfc;
+}
+
+.dlTab {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #6b7280;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.dlTabActive {
+  background: var(--ds-accent);
+  color: #fff !important;
+}
+
+.dlTabBody {
+  padding: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.dlPanel {
+  padding: 0.4rem 0 0.6rem;
+}
+
+.dlToolbarRight {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.dlPageSize {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--ds-muted);
+}
+
+.dlPageSize select {
+  appearance: none;
+  border: 1px solid var(--ds-border);
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2398004c' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 0.55rem center;
+  color: #111827;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.32rem 1.7rem 0.32rem 0.65rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dlFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.9rem 1.15rem 1.1rem;
+  border-top: 1px solid var(--ds-border);
+}
+
+.dlPager {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: auto;
+}
+
+.dlCount {
+  font-size: 0.8rem;
+  color: var(--ds-muted);
+}
+
+.dlDownload {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--ds-accent) !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dlPageMeta {
+  font-size: 0.8rem;
+  color: var(--ds-muted);
+  padding: 0 0.4rem;
+}
+
+.dlPanel .dsTable {
+  min-width: 720px;
+  table-layout: auto;
+}
+
+.dlPanel .dsTable td {
+  white-space: normal;
+}
+
+.dlPriority {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.dlPriorityHigh {
+  background: #fee4e2;
+  color: #b42318;
+}
+
+.dlPriorityMed {
+  background: #fffaeb;
+  color: #b54708;
+}
+
+.dlPriorityLow {
+  background: #f3f4f6;
+  color: #4b5563;
+}

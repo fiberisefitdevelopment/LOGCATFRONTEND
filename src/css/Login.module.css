@@ -1,0 +1,507 @@
+/* Modern Login Container */
+.loginContainer {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.backgroundOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.05);
+  z-index: 0;
+}
+
+/* Hero Section (Left Side) */
+.heroSection {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(152, 0, 76, 0.8) 0%,
+    rgba(152, 0, 76, 0.6) 50%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroContent {
+  text-align: center;
+  color: white;
+  z-index: 3;
+  padding: 2rem;
+  max-width: 500px;
+}
+
+.heroLogo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 2rem;
+  filter: brightness(1.1);
+  transition: transform 0.3s ease;
+}
+
+.heroLogo:hover {
+  transform: scale(1.05);
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  line-height: 1.2;
+}
+
+.heroSubtitle {
+  font-size: 1.1rem;
+  font-weight: 300;
+  opacity: 0.9;
+  line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Section (Right Side) */
+.formSection {
+  flex: 1;
+  background: #f4f5f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.formContainer {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.25rem 2rem 1.75rem;
+  background: #ffffff;
+  border: 1px solid #e8eaef;
+  border-radius: 20px;
+  box-shadow: 0 18px 50px rgba(28, 25, 38, 0.08);
+}
+
+/* Form Header */
+.formHeader {
+  text-align: left;
+  margin-bottom: 1.75rem;
+}
+
+.formTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #1a1d26;
+  margin: 0 0 0.35rem;
+}
+
+.formSubtitle {
+  font-size: 0.95rem;
+  color: #5c6473;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.formSubtitleAccent {
+  font-weight: 700;
+  color: rgb(152, 0, 76);
+}
+
+.formAlert {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 10px;
+  background: #fdecec;
+  border: 1px solid #f3b4b4;
+  color: #9b1c1c;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.formAlertIcon {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+  font-size: 1.15rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.inputLabel {
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: #3d4450;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputWrapper:focus-within .inputIcon {
+  color: rgb(152, 0, 76);
+}
+
+.input {
+  width: 100%;
+  height: 3.15rem;
+  padding: 0 2.75rem 0 2.75rem;
+  border: 1.5px solid #d5dae3;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  background: #fff;
+  color: #1a1d26;
+}
+
+.input:focus {
+  outline: none;
+  border-color: rgb(152, 0, 76);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(152, 0, 76, 0.14);
+}
+
+.input::placeholder {
+  color: #8b93a1;
+  font-weight: 400;
+}
+
+.inputError {
+  border-color: #c53030;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(197, 48, 48, 0.12);
+}
+
+.inputError:focus {
+  border-color: #c53030;
+  box-shadow: 0 0 0 3px rgba(197, 48, 48, 0.16);
+}
+
+.inputIcon {
+  position: absolute;
+  left: 0.9rem;
+  color: #8b93a1;
+  font-size: 1.2rem;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 0.65rem;
+  background: none;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 1.25rem;
+  padding: 0.35rem;
+  border-radius: 6px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.passwordToggle:hover {
+  color: rgb(152, 0, 76);
+  background: rgba(152, 0, 76, 0.08);
+}
+
+.errorMessage {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+  color: #b42318;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.errorMessage svg {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+  font-size: 1rem;
+}
+
+/* Checkbox Styles */
+.checkboxGroup {
+  display: flex;
+  align-items: center;
+  margin: 0.1rem 0 0.15rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-right: 0.75rem;
+  accent-color: rgb(152, 0, 76);
+  cursor: pointer;
+}
+
+.checkboxText {
+  color: #4a5568;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Login Button */
+.loginButton {
+  width: 100%;
+  min-height: 3.15rem;
+  padding: 0.85rem 1.5rem;
+  background: rgb(152, 0, 76);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.15s ease, box-shadow 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  box-shadow: 0 8px 18px rgba(152, 0, 76, 0.22);
+  margin-top: 0.35rem;
+}
+
+.loginButton:hover:not(:disabled) {
+  background: rgb(128, 0, 64);
+}
+
+.loginButton:active:not(:disabled) {
+  background: rgb(110, 0, 55);
+}
+
+.loginButtonLoading,
+.loginButton:disabled {
+  opacity: 1;
+  cursor: wait;
+  background: rgb(128, 0, 64);
+}
+
+.loginButtonLoading:hover {
+  transform: none;
+}
+
+.buttonSpinner {
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: buttonSpin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes buttonSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Form Footer */
+.formFooter {
+  margin-top: 1.5rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid #eceef2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.footerLink {
+  display: flex;
+  align-items: center;
+  color: rgb(152, 0, 76);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+}
+
+.footerLink:hover {
+  color: rgb(120, 0, 60);
+  background: rgba(152, 0, 76, 0.05);
+  padding-left: 0.5rem;
+}
+
+.footerLinkIcon {
+  margin-right: 0.5rem;
+  font-size: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.footerLink:hover .footerLinkIcon {
+  transform: translateX(2px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .heroTitle {
+    font-size: 2rem;
+  }
+  
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .loginContainer {
+    flex-direction: column;
+  }
+  
+  .heroSection {
+    min-height: 40vh;
+    flex: none;
+  }
+  
+  .formSection {
+    flex: none;
+    padding: 1.25rem 1rem;
+    box-shadow: none;
+  }
+  
+  .formContainer {
+    padding: 1.75rem 1.35rem 1.4rem;
+  }
+  
+  .heroContent {
+    padding: 1rem;
+  }
+  
+  .heroTitle {
+    font-size: 1.75rem;
+  }
+  
+  .heroLogo {
+    width: 80px;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .formSection {
+    padding: 1rem 0.75rem;
+  }
+  
+  .formContainer {
+    padding: 1.5rem 1.15rem 1.25rem;
+  }
+  
+  .formTitle {
+    font-size: 1.5rem;
+  }
+  
+  .heroSection {
+    min-height: 35vh;
+  }
+  
+  .heroTitle {
+    font-size: 1.5rem;
+  }
+  
+  .heroSubtitle {
+    font-size: 0.9rem;
+  }
+}
+
+/* Loading handled by .buttonSpinner */
+
+/* Focus styles for accessibility */
+.checkbox:focus-visible,
+.loginButton:focus-visible,
+.passwordToggle:focus-visible,
+.footerLink:focus-visible {
+  outline: 2px solid rgb(152, 0, 76);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .input {
+    border-width: 3px;
+  }
+  
+  .loginButton {
+    border: 2px solid white;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .input,
+  .loginButton,
+  .footerLink,
+  .passwordToggle,
+  .heroLogo {
+    transition: none;
+  }
+  
+  .loginButton:hover {
+    transform: none;
+  }
+
+  .buttonSpinner {
+    animation: none;
+    border-color: #fff;
+  }
+}

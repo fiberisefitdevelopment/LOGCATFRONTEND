@@ -1,0 +1,99 @@
+.navBar {
+  width: 100%;
+  height: var(--app-header-height, 56px);
+  background: linear-gradient(180deg, #a80054 0%, #98004c 55%, #860044 100%);
+  color: #fff;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08) inset,
+    0 8px 24px rgba(88, 0, 44, 0.18);
+  position: sticky;
+  top: 0;
+  z-index: 80;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 100%;
+  min-height: var(--app-header-height, 56px);
+  padding: 0 20px;
+  flex-wrap: nowrap;
+}
+
+.logoButton {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 108px;
+  max-height: 36px;
+  height: auto;
+  display: block;
+  mix-blend-mode: screen;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.clock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.clockDate {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62) !important;
+}
+
+.clockTime {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #fff !important;
+}
+
+.divider {
+  width: 1px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.18);
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 768px) {
+  :root {
+    --app-header-height: 52px;
+  }
+
+  .container {
+    padding: 0 12px;
+  }
+
+  .clock {
+    display: none;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .logo {
+    width: 92px;
+  }
+}

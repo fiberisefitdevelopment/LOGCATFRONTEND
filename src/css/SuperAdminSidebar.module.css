@@ -1,0 +1,125 @@
+.shell {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  max-width: 100%;
+  min-height: calc(100vh - var(--app-header-height, 56px));
+  background: #f4f5f7;
+}
+
+.sidebar {
+  width: 248px;
+  flex-shrink: 0;
+  background: #fff;
+  border-right: 1px solid #eceef2;
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  position: sticky;
+  top: var(--app-header-height, 56px);
+  height: calc(100vh - var(--app-header-height, 56px));
+  margin-top: 0;
+  overflow: auto;
+}
+
+.sidebarCollapsed {
+  width: 72px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 14px 12px;
+  border-bottom: 1px solid #f1e4ea;
+}
+
+.brandTitle {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #98004c !important;
+}
+
+.toggle {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  background: #fdf4f8;
+  color: #98004c;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.group {
+  padding: 12px 10px 4px;
+}
+
+.groupLabel {
+  margin: 0 8px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9aa0a6 !important;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  margin-bottom: 2px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #2a1a22 !important;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.link:hover {
+  background: #f8eef3;
+  color: #98004c !important;
+}
+
+.linkActive {
+  background: rgba(152, 0, 76, 0.1);
+  color: #98004c !important;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.labelHidden {
+  display: none;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    position: fixed;
+    top: var(--app-header-height, 56px);
+    z-index: 70;
+    left: 0;
+    height: calc(100vh - var(--app-header-height, 56px));
+  }
+
+  .main {
+    margin-left: 72px;
+  }
+}

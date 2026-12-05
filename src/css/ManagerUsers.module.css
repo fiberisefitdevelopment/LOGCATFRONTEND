@@ -1,0 +1,311 @@
+.page {
+  min-height: calc(100vh - 56px);
+  background: #f4f5f7;
+  padding: 1.35rem 1.5rem 2rem;
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: none;
+  border-radius: 999px;
+  background: #98004c;
+  color: #fff;
+  cursor: pointer;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827 !important;
+}
+
+.subtitle {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: #6b7280 !important;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.tabs {
+  display: inline-flex;
+  padding: 4px;
+  background: #fff;
+  border: 1px solid #eceef2;
+  border-radius: 12px;
+  gap: 4px;
+}
+
+.tab {
+  border: none;
+  background: transparent;
+  padding: 8px 14px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.tabActive {
+  background: #98004c;
+  color: #fff !important;
+}
+
+.addBtn {
+  border: none;
+  background: #98004c;
+  color: #fff;
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.addBtnGhost {
+  background: #fff;
+  color: #98004c;
+  border: 1px solid rgba(152, 0, 76, 0.25);
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eceef2;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.04);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: #faf7f8 !important;
+  color: #6b7280 !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 700 !important;
+  padding: 0.75rem 1rem !important;
+  text-align: left !important;
+}
+
+.table td {
+  padding: 0.85rem 1rem !important;
+  border-top: 1px solid #f3e7ed;
+  color: #1f1220 !important;
+  font-size: 0.9rem !important;
+  text-align: left !important;
+}
+
+.table tbody tr:hover td {
+  background: #fdf8fa;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.muted {
+  color: #6b7280 !important;
+}
+
+.moreBtn {
+  border: 1px solid rgba(152, 0, 76, 0.2);
+  background: rgba(152, 0, 76, 0.08);
+  color: #98004c;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dangerBtn {
+  border: 1px solid #fecaca;
+  background: #fff;
+  color: #b91c1c;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.roleSelect {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #eceef2;
+  background: #fff;
+  color: #1f1220;
+  font-size: 13px;
+}
+
+.empty {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: #6b7280 !important;
+}
+
+.modalGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1.25rem;
+}
+
+.modalItem label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9aa0a6 !important;
+}
+
+.modalItem span {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  color: #1f1220 !important;
+}
+
+.footerActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.grantBtn {
+  border: none;
+  background: #98004c;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.removeBtn {
+  border: none;
+  background: #b91c1c;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.viewbtn{
+  width: 5rem;
+  background: #fff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 0px 10px #00000029;
+  border-radius: 8px;
+  color: rgb(152, 0, 76);
+  font-size: 0.8rem;
+  border: 0px;
+  padding: 9px;
+}
+.deviceSummary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.upperData {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  background: 0% 0% no-repeat padding-box rgb(152, 0, 76);
+  box-shadow: 0px 0px 50px #00000029;
+  border-radius: 20px 20px 0px 0px;
+  height: fit-content;
+  padding: 1rem;
+}
+
+.UpperTextData {
+  color: white;
+}
+
+.lowerData {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: fit-content;
+}
+
+.insideTableBody {
+  margin: 0.5rem;
+  width: 7rem;
+  text-align: center;
+}
+.Header{
+  font-size: x-large;
+}
+.adminbtn {
+  margin-left: 13px;
+  width: 5rem;
+  background: rgb(152, 0, 76) 0% 0% no-repeat padding-box;
+  box-shadow: 0px 0px 10px #00000029;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 0.8rem;
+  border: 0px;
+  padding: 6px;
+}
+.addTicketBtn{
+  background-color: rgb(152, 0, 76);
+  color: #fff;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+@media (min-width: 1200px) {
+  /* Add your CSS rules for desktops here */
+
+}
+
+/* Styles for laptops */
+@media (min-width: 992px) and (max-width: 1199px) {}
+
+/* Styles for tablets */
+@media (min-width: 768px) and (max-width: 991px) {}
+
+/* Styles for phones */
+@media (max-width: 767px) {
+  /* Add your CSS rules for phones here */
+
+}

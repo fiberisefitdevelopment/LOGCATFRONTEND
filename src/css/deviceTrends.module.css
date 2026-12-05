@@ -1,0 +1,223 @@
+.trendsWrap {
+  width: 100%;
+  min-width: 0;
+  padding: 0.85rem 1rem 1rem;
+}
+
+.trendsToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.7rem;
+}
+
+.trendsHint {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+.trendsLoadBtn {
+  appearance: none;
+  border: 1px solid #98004c;
+  background: #fff;
+  color: #98004c;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.trendsLoadBtn:hover:not(:disabled) {
+  background: #98004c;
+  color: #fff;
+}
+
+.trendsLoadBtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.trendsScroller {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.trendsTable {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: max-content;
+  min-width: 100%;
+  font-size: 0.8rem;
+}
+
+.trendsTable th,
+.trendsTable td {
+  min-width: 6.75rem;
+  width: 6.75rem;
+  padding: 0.55rem 0.45rem;
+  text-align: center !important;
+  white-space: nowrap;
+  border: none !important;
+  border-bottom: 1px solid #ececec !important;
+  vertical-align: middle;
+  color: #1f2937;
+  background: #fff;
+}
+
+.headCell {
+  background: #98004c !important;
+  color: #fff !important;
+  font-weight: 700 !important;
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  border-bottom: none !important;
+}
+
+.timeHead {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  line-height: 1.2;
+}
+
+.timeDate,
+.timeHour {
+  color: #fff !important;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.stickyCol {
+  position: sticky;
+  z-index: 3;
+  min-width: 7.5rem !important;
+  width: 7.5rem !important;
+  box-shadow: 4px 0 8px rgba(17, 24, 39, 0.06);
+}
+
+.stickyParam {
+  left: 0;
+}
+
+.stickyUnit {
+  left: 7.5rem;
+}
+
+.trendsTable thead .stickyCol {
+  z-index: 6;
+  background: #98004c !important;
+  color: #fff !important;
+}
+
+.rowEven td {
+  background: #fff !important;
+}
+
+.rowOdd td {
+  background: #f8f5f7 !important;
+}
+
+.rowEven th.stickyCol {
+  background: #fff !important;
+  color: #111827 !important;
+  font-weight: 700;
+}
+
+.rowOdd th.stickyCol {
+  background: #f8f5f7 !important;
+  color: #111827 !important;
+  font-weight: 700;
+}
+
+.trendsEmpty {
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #6b7280;
+}
+
+.trendsSpinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #98004c;
+  border-radius: 50%;
+  animation: trendsSpin 0.7s linear infinite;
+}
+
+@keyframes trendsSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* legacy classes kept for TrendsOfNewData */
+.trendsInnerValueEven {
+  display: flex;
+  background-color: #fff;
+  justify-content: space-around;
+}
+
+.trendsInnerValueOdd {
+  display: flex;
+  font-size: 0.9rem;
+  justify-content: space-around;
+  background-color: #efefef;
+}
+
+.noDataFound {
+  width: 100%;
+  height: 100px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  font-size: 1.3rem;
+}
+
+.trendsInnerValueTop {
+  display: flex;
+  background-color: #535252;
+  color: white;
+  justify-content: space-around;
+}
+
+.trendsInnerDataTop {
+  display: flex;
+  min-width: fit-content;
+  background-color: #535252;
+  color: white;
+}
+
+.trendsInnerDataEven {
+  display: flex;
+  max-width: fit-content;
+  width: max-content;
+  background-color: #efefef;
+}
+
+.trendsInnerDataOdd {
+  display: flex;
+  max-width: fit-content;
+  font-size: 0.9rem;
+  background-color: #fff;
+}
+
+.insideMapData {
+  margin: 0.8rem;
+  width: 6rem;
+  text-align: center;
+  flex-shrink: 0;
+}
